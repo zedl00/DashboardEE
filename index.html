@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto BI Casino - Propuesta Ejecutiva</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.js"></script>
+    <style>
+        .casino-blue { color: #1E3A8A; }
+        .casino-red { color: #8B0000; }
+        .casino-gold { color: #D4AF37; }
+        .casino-green { color: #006400; }
+        .bg-casino-blue { background-color: #1E3A8A; }
+        .bg-casino-red { background-color: #8B0000; }
+        .bg-casino-gold { background-color: #D4AF37; }
+        .bg-casino-green { background-color: #006400; }
+        .border-casino-gold { border-color: #D4AF37; }
+        .text-casino-gold { color: #D4AF37; }
+        .text-casino-blue { color: #1E3A8A; }
+        .text-casino-red { color: #8B0000; }
+        .text-casino-green { color: #006400; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- Header -->
+    <header class="bg-gradient-to-r from-blue-900 to-red-900 text-white">
+        <div class="container mx-auto px-6 py-8">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between">
+                <div class="mb-4 md:mb-0">
+                    <h1 class="text-3xl md:text-4xl font-bold">Sistema de Business Intelligence</h1>
+                    <p class="text-lg md:text-xl mt-2">Modernización de Reportes y Análisis de Casino</p>
+                </div>
+                <div class="text-left md:text-right">
+                    <p class="text-yellow-300 font-semibold">Propuesta Ejecutiva</p>
+                    <p class="text-sm">Diciembre 2024</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6">
+            <ul class="flex flex-wrap space-x-4 md:space-x-8 py-4 text-sm font-medium">
+                <li><a href="#resumen" class="text-blue-900 hover:text-yellow-600 transition">Resumen Ejecutivo</a></li>
+                <li><a href="#justificacion" class="text-blue-900 hover:text-yellow-600 transition">Justificación</a></li>
+                <li><a href="#arquitectura" class="text-blue-900 hover:text-yellow-600 transition">Arquitectura</a></li>
+                <li><a href="#cronograma" class="text-blue-900 hover:text-yellow-600 transition">Cronograma</a></li>
+                <li><a href="#presupuesto" class="text-blue-900 hover:text-yellow-600 transition">Presupuesto</a></li>
+                <li><a href="#roi" class="text-blue-900 hover:text-yellow-600 transition">ROI</a></li>
+                <li><a href="#aprobacion" class="text-blue-900 hover:text-yellow-600 transition">Aprobación</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container mx-auto px-4 md:px-6 py-8">
+        
+        <!-- Resumen Ejecutivo -->
+        <section id="resumen" class="mb-12">
+            <div class="bg-white rounded-lg shadow-lg p-6 md:p-8">
+                <h2 class="text-2xl md:text-3xl font-bold text-blue-900 mb-6">📊 Resumen Ejecutivo</h2>
+                
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-lg md:text-xl font-semibold mb-4 text-red-800">Situación Actual</h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li class="flex items-start">
+                                <span class="text-red-500 mr-2">•</span>
+                                <span>Sistema DataFlex 3.2.1 operativo pero con reportes limitados</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-red-500 mr-2">•</span>
+                                <span>Generación manual de reportes consume tiempo valioso</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-red-500 mr-2">•</span>
+                                <span>Falta de dashboards en tiempo real para toma de decisiones</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-red-500 mr-2">•</span>
+                                <span>Análisis de tendencias requiere trabajo manual intensivo</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-red-500 mr-2">•</span>
+                                <span>Información crítica no está disponible para la gerencia</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-lg md:text-xl font-semibold mb-4 text-green-800">Propuesta de Solución</h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li class="flex items-start">
+                                <span class="text-green-500 mr-2">•</span>
+                                <span>Implementar dashboards interactivos en Power BI</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-500 mr-2">•</span>
+                                <span>Sincronización automática de datos cada 4 horas</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-500 mr-2">•</span>
+                                <span>Reportes ejecutivos disponibles 24/7</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-500 mr-2">•</span>
+                                <span>Análisis de KPIs en tiempo real</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-green-500 mr-2">•</span>
+                                <span>Acceso desde cualquier dispositivo (móvil, tablet, PC)</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="mt-8 p-6 bg-yellow-50 rounded-lg border-l-4 border-yellow-400">
+                    <h3 class="text-lg font-semibold text-red-800 mb-2">🎯 Beneficio Clave</h3>
+                    <p class="text-gray-700">
+                        <strong>Transformar datos operativos en inteligencia de negocio</strong> que permita tomar decisiones 
+                        estratégicas basadas en información real y actualizada, mejorando la rentabilidad y eficiencia operativa del casino.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Justificación -->
+        <section id="justificacion" class="mb-12">
+            <div class="bg-white rounded-lg shadow-lg p-6 md:p-8">
+                <h2 class="text-2xl md:text-3xl font-bold text-blue-900 mb-6">🎯 Justificación del Proyecto</h2>
+                
+                <div class="grid md:grid-cols-3 gap-6 mb-8">
+                    <div class="text-center p-6 bg-red-50 rounded-lg border border-red-200">
+                        <div class="text-3xl font-bold text-red-600 mb-2">⏰</div>
+                        <h3 class="font-semibold text-red-800 mb-2">Tiempo</h3>
+                        <p class="text-sm text-gray-600">Reducir 80% el tiempo de generación de reportes</p>
+                    </div>
+                    
+                    <div class="text-center p-6 bg-green-50 rounded-lg border border-green-200">
+                        <div class="text-3xl font-bold text-green-600 mb-2">💰</div>
+                        <h3 class="font-semibold text-green-800 mb-2">Costos</h3>
+                        <p class="text-sm text-gray-600">Ahorrar $2,000 USD/mes en horas de analista</p>
+                    </div>
+                    
+                    <div class="text-center p-6 bg-blue-50 rounded-lg border border-blue-200">
+                        <div class="text-3xl font-bold text-blue-600 mb-2">📈</div>
+                        <h3 class="font-semibold text-blue-800 mb-2">Decisiones</h3>
+                        <p class="text-sm text-gray-600">Información en tiempo real para decisiones críticas</p>
+                    </div>
+                </div>
+
+                <h3 class="text-lg md:text-xl font-semibold mb-4 text-red-800">¿Por qué necesitamos un servidor intermedio?</h3>
+                <div class="bg-blue-50 p-6 rounded-lg border border-blue-200">
+                    <p class="mb-4 text-gray-700">
+                        <strong>DataFlex 3.2.1 utiliza un formato de base de datos propietario</strong> que Power BI no puede leer directamente. 
+                        Necesitamos un "traductor" que convierta estos datos a un formato estándar (PostgreSQL/SQL Server).
+                    </p>
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <div class="bg-white p-4 rounded border">
+                            <h4 class="font-semibold text-blue-800 mb-2">Sin servidor intermedio:</h4>
+                            <ul class="text-sm text-gray-600 space-y-1">
+                                <li>• Power BI no puede conectar a DataFlex</li>
+                                <li>• Exportación manual de datos</li>
+                                <li>• Reportes desactualizados</li>
+                                <li>• Proceso propenso a errores</li>
+                            </ul>
+                        </div>
+                        <div class="bg-white p-4 rounded border">
+                            <h4 class="font-semibold text-green-800 mb-2">Con servidor intermedio:</h4>
+                            <ul class="text-sm text-gray-600 space-y-1">
+                                <li>• Sincronización automática cada 4 horas</li>
+                                <li>• Power BI se conecta directamente</li>
+                                <li>• Datos siempre actualizados</li>
+                                <li>• Proceso confiable y automático</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Arquitectura y Opciones -->
+        <section id="arquitectura" class="mb-12">
+            <div class="bg-white rounded-lg shadow-lg p-6 md:p-8">
+                <h2 class="text-2xl md:text-3xl font-bold text-blue-900 mb-6">🏗️ Arquitectura y Opciones Técnicas</h2>
+                
+                <!-- Diagrama de Arquitectura -->
+                <div class="mb-8 p-6 bg-gray-50 rounded-lg border">
+                    <h3 class="text-lg font-semibold mb-4">Flujo de Datos Propuesto</h3>
+                    <div class="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-4 text-sm">
+                        <div class="bg-blue-100 p-4 rounded-lg text-center border border-blue-300 w-full md:w-auto">
+                            <div class="font-semibold">DataFlex 3.2.1</div>
+                            <div class="text-xs text-gray-600">Datos Casino</div>
+                        </div>
+                        <div class="text-2xl text-gray-400 hidden md:block">→</div>
+                        <div class="bg-yellow-100 p-4 rounded-lg text-center border border-yellow-300 w-full md:w-auto">
+                            <div class="font-semibold">DataPump</div>
+                            <div class="text-xs text-gray-600">Sincronización</div>
+                        </div>
+                        <div class="text-2xl text-gray-400 hidden md:block">→</div>
+                        <div class="bg-green-100 p-4 rounded-lg text-center border border-green-300 w-full md:w-auto">
+                            <div class="font-semibold">Base de Datos</div>
+                            <div class="text-xs text-gray-600">PostgreSQL/SQL</div>
+                        </div>
+                        <div class="text-2xl text-gray-400 hidden md:block">→</div>
+                        <div class="bg-purple-100 p-4 rounded-lg text-center border border-purple-300 w-full md:w-auto">
+                            <div class="font-semibold">Power BI</div>
+                            <div class="text-xs text-gray-600">Dashboards</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Comparación de Opciones -->
+                <h3 class="text-lg md:text-xl font-semibold mb-4 text-red-800">Opciones de Servidor de Base de Datos</h3>
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    <!-- Opción 1: Supabase -->
+                    <div class="border-2 border-green-300 rounded-lg p-6 bg-green-50">
+                        <h4 class="text-lg font-bold text-green-800 mb-3">🟢 Opción 1: Supabase (Recomendada)</h4>
+                        
+                        <div class="mb-4">
+                            <h5 class="font-semibold text-green-700 mb-2">Ventajas:</h5>
+                            <ul class="text-sm space-y-1 text-gray-700">
+                                <li>• Configuración inmediata (sin instalación)</li>
+                                <li>• Mantenimiento incluido</li>
+                                <li>• Backups automáticos</li>
+                                <li>• Escalabilidad automática</li>
+                                <li>• SSL/TLS incluido</li>
+                                <li>• Soporte 24/7</li>
+                                <li>• Dashboard web incluido</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h5 class="font-semibold text-red-700 mb-2">Desventajas:</h5>
+                            <ul class="text-sm space-y-1 text-gray-700">
+                                <li>• Costo mensual recurrente</li>
+                                <li>• Dependencia de proveedor externo</li>
+                                <li>• Requiere conectividad a Internet</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="bg-white p-3 rounded border border-green-200">
+                            <h5 class="font-semibold text-green-700 mb-1">Costo:</h5>
+                            <p class="text-lg font-bold text-green-800">$25 USD/mes</p>
+                            <p class="text-xs text-gray-600">Plan Pro - 8GB almacenamiento</p>
+                        </div>
+                    </div>
+
+                    <!-- Opción 2: Servidor Propio -->
+                    <div class="border-2 border-blue-300 rounded-lg p-6 bg-blue-50">
+                        <h4 class="text-lg font-bold text-blue-800 mb-3">🔵 Opción 2: Servidor Propio + SQL Express</h4>
+                        
+                        <div class="mb-4">
+                            <h5 class="font-semibold text-blue-700 mb-2">Ventajas:</h5>
+                            <ul class="text-sm space-y-1 text-gray-700">
+                                <li>• Control total de la infraestructura</li>
+                                <li>• Sin dependencia externa</li>
+                                <li>• SQL Server Express gratuito</li>
+                                <li>• Datos en premisas</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="mb-4">
+                            <h5 class="font-semibold text-red-700 mb-2">Desventajas:</h5>
+                            <ul class="text-sm space-y-1 text-gray-700">
+                                <li>• Requiere administración técnica</li>
+                                <li>• Backups manuales</li>
+                                <li>• Configuración más compleja</li>
+                                <li>• Costo de servidor/hosting</li>
+                                <li>• Sin soporte incluido</li>
+                                <li>• Limitaciones SQL Express (10GB)</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="bg-white p-3 rounded border border-blue-200">
+                            <h5 class="font-semibold text-blue-700 mb-1">Costo:</h5>
+                            <p class="text-lg font-bold text-blue-800">$200-400 USD/mes</p>
+                            <p class="text-xs text-gray-600">Servidor cloud + administración</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-6 p-4 bg-yellow-50 border-l-4 border-yellow-400 rounded">
+                    <h4 class="font-semibold text-yellow-800 mb-2">💡 Recomendación Técnica</h4>
+                    <p class="text-gray-700">
+                        <strong>Supabase es la opción recomendada</strong> por su facilidad de implementación, menor costo total 
+                        y mantenimiento incluido. Para un casino, la confiabilidad y soporte 24/7 son críticos.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cronograma -->
+        <section id="cronograma" class="mb-12">
+            <div class="bg-white rounded-lg shadow-lg p-6 md:p-8">
+                <h2 class="text-2xl md:text-3xl font-bold text-blue-900 mb-6">📅 Cronograma del Proyecto</h2>
+                
+                <div class="mb-6">
+                    <h3 class="text-lg font-semibold mb-4">Duración Total: 3-4 semanas (15-20 días hábiles)</h3>
+                </div>
+
+                <!-- Gantt Chart Visual -->
+                <div class="overflow-x-auto">
+                    <table class="w-full text-sm border border-gray-300">
+                        <thead>
+                            <tr class="bg-gray-100">
+                                <th class="text-left p-3 font-semibold border border-gray-300">Fase del Proyecto</th>
+                                <th class="text-center p-2 font-semibold border border-gray-300">Duración</th>
+                                <th class="text-center p-2 font-semibold border border-gray-300">Sem 1</th>
+                                <th class="text-center p-2 font-semibold border border-gray-300">Sem 2</th>
+                                <th class="text-center p-2 font-semibold border border-gray-300">Sem 3</th>
+                                <th class="text-center p-2 font-semibold border border-gray-300">Sem 4</th>
+                                <th class="text-left p-3 font-semibold border border-gray-300">Responsable</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b border-gray-300">
+                                <td class="p-3 border border-gray-300">📋 1. Planeación y Aprobación</td>
+                                <td class="text-center p-2 border border-gray-300">2 días</td>
+                                <td class="text-center p-2 border border-gray-300"><div class="bg-blue-500 h-4 rounded mx-1"></div></td>
+                                <td class="text-center p-2 border border-gray-300"></td>
+                                <td class="text-center p-2 border border-gray-300"></td>
+                                <td class="text-center p-2 border border-gray-300"></td>
+                                <td class="p-3 border border-gray-300">Gerencia + TI</td>
+                            </tr>
+                            <tr class="border-b border-gray-300">
+                                <td class="p-3 border border-gray-300">🔧 2. Configuración Supabase</td>
+                                <td class="text-center p-2 border border-gray-300">1 día</td>
+                                <td class="text-center p-2 border border-gray-300"><div class="bg-green-500 h-4 rounded mx-1 ml-8"></div></td>
+                                <td class="text-center p-2 border border-gray-300"></td>
+                                <td class="text-center p-2 border border-gray-300"></td>
+                                <td class="text-center p-2 border border-gray-300"></td>
+                                <td class="p-3 border border-gray-300">Desarrollador</td>
+                            </tr>
+                            <tr class="border-b border-gray-300">
+                                <td class="p-3 border border-gray-300">💻 3. Instalación DataPump</td>
+                                <td class="text-center p-2 border border-gray-300">2 días</td>
+                                <td class="text-center p-2 border border-gray-300"></td>
+                                <td class="text-center p-2 border border-gray-300"><div class="bg-yellow-500 h-4 rounded mx-1"></div></td>
+                                <td class="text-center p-2 border border-gray-300"></td>
+                                <td class="text-center p-2 border border-gray-300"></td>
+                                <td class="p-3 border border-gray-300">TI + Consultor</td>
+                            </tr>
+                            <tr class="border-b border-gray-300">
+                                <td class="p-3 border border-gray-300">🔄 4. Configuración Sincronización</td>
+                                <td class="text-center p-2 border border-gray-300">3 días</td>
+                                <td class="text-center p-2 border border-gray-300"></td>
+                                <td class="text-center p-2 border border-gray-300"><div class="bg-orange-500 h-4 rounded mx-1 ml-4"></div></td>
+                                <td class="text-center p-2 border border-gray-300"></td>
+                                <td class="text-center p-2 border border-gray-300"></td>
+                                <td class="p-3 border border-gray-300">Consultor</td>
+                            </tr>
+                            <tr class="border-b border-gray-300">
+                                <td class="p-3 border border-gray-300">📊 5. Desarrollo Dashboards Power BI</td>
+                                <td class="text-center p-2 border border-gray-300">5 días</td>
+                                <td class="text-center p-2 border border-gray-300"></td>
+                                <td class="text-center p-2 border border-gray-300"></td>
+                                <td class="text-center p-2 border border-gray-300"><div class="bg-purple-500 h-4 rounded mx-1"></div></td>
+                                <td class="text-center p-2 border border-gray-300"></td>
+                                <td class="p-3 border border-gray-300">Analista BI</td>
+                            </tr>
+                            <tr class="border-b border-gray-300">
+                                <td class="p-3 border border-gray-300">🧪 6. Pruebas y Validación</td>
+                                <td class="text-center p-2 border border-gray-300">2 días</td>
+                                <td class="text-center p-2 border border-gray-300"></td>
+                                <td class="text-center p-2 border border-gray-300"></td>
+                                <td class="text-center p-2 border border-gray-300"></td>
+                                <td class="text-center p-2 border border-gray-300"><div class="bg-red-500 h-4 rounded mx-1"></div></td>
+                                <td class="p-3 border border-gray-300">Usuario Final</td>
+                            </tr>
+                            <tr class="border-b border-gray-300">
+                                <td class="p-3 border border-gray-300">🎓 7. Capacitación y Go-Live</td>
+                                <td class="text-center p-2 border border-gray-300">1 día</td>
+                                <td class="text-center p-2 border border-gray-300"></td>
+                                <td class="text-center p-2 border border-gray-300"></td>
+                                <td class="text-center p-2 border border-gray-300"></td>
+                                <td class="text-center p-2 border border-gray-300"><div class="bg-green-600 h-4 rounded mx-1 ml-4"></div></td>
+                                <td class="p-3 border border-gray-300">Consultor + TI</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="mt-6 grid md:grid-cols-3 gap-4">
+                    <div class="bg-blue-50 p-4 rounded-lg border border-blue-200">
+                        <h4 class="font-semibold text-blue-800 mb-2">🎯 Hitos Críticos</h4>
+                        <ul class="text-sm text-gray-700 space-y-1">
+                            <li>• Día 3: Primera sincronización exitosa</li>
+                            <li>• Día 10: Dashboards funcionales</li>
+                            <li>• Día 15: Aprobación usuario final</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-yellow-50 p-4 rounded-lg border border-yellow-200">
+                        <h4 class="font-semibold text-yellow-800 mb-2">⚠️ Riesgos de Tiempo</h4>
+                        <ul class="text-sm text-gray-700 space-y-1">
+                            <li>• Conectividad de red</li>
+                            <li>• Validación de datos</li>
+                            <li>• Cambios en requerimientos</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-green-50 p-4 rounded-lg border border-green-200">
+                        <h4 class="font-semibold text-green-800 mb-2">✅ Entregables</h4>
+                        <ul class="text-sm text-gray-700 space-y-1">
+                            <li>• Sistema de sincronización</li>
+                            <li>• 5+ dashboards ejecutivos</li>
+                            <li>• Documentación técnica</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Presupuesto -->
+        <section id="presupuesto" class="mb-12">
+            <div class="bg-white rounded-lg shadow-lg p-6 md:p-8">
+                <h2 class="text-2xl md:text-3xl font-bold text-blue-900 mb-6">💰 Presupuesto Detallado</h2>
+                
+                <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <!-- Costos Únicos -->
+                    <div>
+                        <h3 class="text-lg md:text-xl font-semibold mb-4 text-red-800">Inversión Inicial (Una vez)</h3>
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center p-3 bg-gray-50 rounded border">
+                                <span>DataFlex DataPump (Licencia)</span>
+                                <span class="font-semibold">$2,500</span>
+                            </div>
+                            <div class="flex justify-between items-center p-3 bg-gray-50 rounded border">
+                                <span>Consultoría e Implementación</span>
+                                <span class="font-semibold">$3,500</span>
+                            </div>
+                            <div class="flex justify-between items-center p-3 bg-gray-50 rounded border">
+                                <span>Desarrollo Dashboards Power BI</span>
+                                <span class="font-semibold">$2,000</span>
+                            </div>
+                            <div class="flex justify-between items-center p-3 bg-gray-50 rounded border">
+                                <span>Capacitación y Documentación</span>
+                                <span class="font-semibold">$500</span>
+                            </div>
+                            <div class="flex justify-between items-center p-3 bg-yellow-100 rounded border border-yellow-300 font-bold">
+                                <span>Total Inversión Inicial</span>
+                                <span class="text-lg">$8,500</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Costos Recurrentes -->
+                    <div>
+                        <h3 class="text-lg md:text-xl font-semibold mb-4 text-green-800">Costos Operativos (Mensual)</h3>
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center p-3 bg-gray-50 rounded border">
+                                <span>Supabase Pro Plan</span>
+                                <span class="font-semibold">$25</span>
+                            </div>
+                            <div class="flex justify-between items-center p-3 bg-gray-50 rounded border">
+                                <span>Power BI Pro (2 usuarios)</span>
+                                <span class="font-semibold">$20</span>
+                            </div>
+                            <div class="flex justify-between items-center p-3 bg-gray-50 rounded border">
+                                <span>Soporte y Mantenimiento</span>
+                                <span class="font-semibold">$200</span>
+                            </div>
+                            <div class="flex justify-between items-center p-3 bg-green-100 rounded border border-green-300 font-bold">
+                                <span>Total Mensual</span>
+                                <span class="text-lg">$245</span>
+                            </div>
+                            <div class="flex justify-between items-center p-3 bg-blue-100 rounded border border-blue-300">
+                                <span>Costo Anual</span>
+                                <span class="font-semibold">$2,940</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Comparación de Opciones -->
+                <h3 class="text-lg md:text-xl font-semibold mb-4 text-blue-800">Comparación de Costos por Opción</h3>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-sm border-collapse border border-gray-300">
+                        <thead class="bg-gray-100">
+                            <tr>
+                                <th class="border border-gray-300 p-3 text-left">Concepto</th>
+                                <th class="border border-gray-300 p-3 text-center">Opción 1: Supabase</th>
+                                <th class="border border-gray-300 p-3 text-center">Opción 2: Servidor Propio</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="border border-gray-300 p-3">Inversión Inicial</td>
+                                <td class="border border-gray-300 p-3 text-center">$8,500</td>
+                                <td class="border border-gray-300 p-3 text-center">$12,500</td>
+                            </tr>
+                            <tr>
+                                <td class="border border-gray-300 p-3">Costo Mensual</td>
+                                <td class="border border-gray-300 p-3 text-center">$245</td>
+                                <td class="border border-gray-300 p-3 text-center">$420</td>
+                            </tr>
+                            <tr>
+                                <td class="border border-gray-300 p-3">Costo Año 1</td>
+                                <td class="border border-gray-300 p-3 text-center">$11,440</td>
+                                <td class="border border-gray-300 p-3 text-center">$17,540</td>
+                            </tr>
+                            <tr class="bg-green-50">
+                                <td class="border border-gray-300 p-3 font-semibold">Ahorro con Supabase</td>
+                                <td class="border border-gray-300 p-3 text-center font-semibold text-green-600">-</td>
+                                <td class="border border-gray-300 p-3 text-center font-semibold text-green-600">$6,100/año</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="mt-6 p-4 bg-green-50 border-l-4 border-green-400 rounded">
+                    <h4 class="font-semibold text-green-800 mb-2">💡 Análisis Financiero</h4>
+                    <p class="text-gray-700">
+                        La opción Supabase representa un <strong>ahorro de $6,100 USD en el primer año</strong> 
+                        comparado con un servidor propio, además de menor complejidad técnica y riesgo operativo.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ROI y Beneficios -->
+        <section id="roi" class="mb-12">
+            <div class="bg-white rounded-lg shadow-lg p-6 md:p-8">
+                <h2 class="text-2xl md:text-3xl font-bold text-blue-900 mb-6">📈 Retorno de Inversión (ROI)</h2>
+                
+                <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <!-- Beneficios Cuantificables -->
+                    <div>
+                        <h3 class="text-lg md:text-xl font-semibold mb-4 text-green-800">💰 Beneficios Económicos</h3>
+                        <div class="space-y-4">
+                            <div class="p-4 bg-green-50 rounded-lg border border-green-200">
+                                <h4 class="font-semibold text-green-800 mb-2">Ahorro en Tiempo de Personal</h4>
+                                <p class="text-sm text-gray-700 mb-2">Actual: 20 horas/mes generando reportes manualmente</p>
+                                <p class="text-sm text-gray-700 mb-2">Nuevo: 2 horas/mes revisando dashboards</p>
+                                <p class="font-semibold text-green-600">Ahorro: $1,800 USD/mes</p>
+                            </div>
+                            
+                            <div class="p-4 bg-blue-50 rounded-lg border border-blue-200">
+                                <h4 class="font-semibold text-blue-800 mb-2">Mejores Decisiones Operativas</h4>
+                                <p class="text-sm text-gray-700 mb-2">Identificación rápida de mesas poco rentables</p>
+                                <p class="text-sm text-gray-700 mb-2">Optimización de horarios y personal</p>
+                                <p class="font-semibold text-blue-600">Impacto estimado: $3,000 USD/mes</p>
+                            </div>
+                            
+                            <div class="p-4 bg-yellow-50 rounded-lg border border-yellow-200">
+                                <h4 class="font-semibold text-yellow-800 mb-2">Reducción de Errores</h4>
+                                <p class="text-sm text-gray-700 mb-2">Eliminación de errores en transcripción manual</p>
+                                <p class="text-sm text-gray-700 mb-2">Datos siempre actualizados y consistentes</p>
+                                <p class="font-semibold text-yellow-600">Ahorro: $500 USD/mes</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Análisis ROI -->
+                    <div>
+                        <h3 class="text-lg md:text-xl font-semibold mb-4 text-red-800">📊 Cálculo de ROI</h3>
+                        <div class="p-6 bg-gray-50 rounded-lg border mb-4">
+                            <canvas id="roiChart" width="400" height="300"></canvas>
+                        </div>
+                        
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center p-3 bg-white rounded border">
+                                <span>Inversión Inicial</span>
+                                <span class="font-semibold text-red-600">-$8,500</span>
+                            </div>
+                            <div class="flex justify-between items-center p-3 bg-white rounded border">
+                                <span>Beneficio Mensual</span>
+                                <span class="font-semibold text-green-600">+$5,300</span>
+                            </div>
+                            <div class="flex justify-between items-center p-3 bg-white rounded border">
+                                <span>Costo Operativo Mensual</span>
+                                <span class="font-semibold text-orange-600">-$245</span>
+                            </div>
+                            <div class="flex justify-between items-center p-3 bg-yellow-100 rounded border border-yellow-300 font-bold">
+                                <span>Beneficio Neto Mensual</span>
+                                <span class="text-lg text-green-600">+$5,055</span>
+                            </div>
+                            <div class="flex justify-between items-center p-3 bg-green-100 rounded border border-green-300">
+                                <span class="font-bold">Tiempo de Recuperación</span>
+                                <span class="font-bold text-green-800 text-lg">1.7 meses</span>
+                            </div>
+                            <div class="flex justify-between items-center p-3 bg-blue-100 rounded border border-blue-300">
+                                <span class="font-bold">ROI Anual</span>
+                                <span class="font-bold text-blue-800 text-lg">612%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="p-6 bg-gradient-to-r from-green-50 to-blue-50 rounded-lg border-l-4 border-green-400">
+                    <h4 class="font-bold text-green-800 text-lg mb-2">🎯 Resumen del ROI</h4>
+                    <p class="text-gray-700">
+                        <strong>El proyecto se paga solo en menos de 2 meses</strong> y genera un retorno de 
+                        <strong>612% anual</strong>. Los beneficios incluyen ahorro de tiempo, mejor toma de decisiones 
+                        y reducción de errores operativos.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Riesgos y Mitigación -->
+        <section class="mb-12">
+            <div class="bg-white rounded-lg shadow-lg p-6 md:p-8">
+                <h2 class="text-2xl md:text-3xl font-bold text-blue-900 mb-6">⚠️ Gestión de Riesgos</h2>
+                
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-lg md:text-xl font-semibold mb-4 text-red-600">Riesgos Identificados</h3>
+                        <div class="space-y-4">
+                            <div class="p-4 border-l-4 border-red-400 bg-red-50 rounded">
+                                <h4 class="font-semibold text-red-800">Conectividad de Red</h4>
+                                <p class="text-sm text-gray-700">Falla en conexión a Supabase</p>
+                                <p class="text-xs text-red-600 mt-1">Probabilidad: Baja | Impacto: Medio</p>
+                            </div>
+                            
+                            <div class="p-4 border-l-4 border-yellow-400 bg-yellow-50 rounded">
+                                <h4 class="font-semibold text-yellow-800">Resistencia al Cambio</h4>
+                                <p class="text-sm text-gray-700">Personal prefiere reportes actuales</p>
+                                <p class="text-xs text-yellow-600 mt-1">Probabilidad: Media | Impacto: Bajo</p>
+                            </div>
+                            
+                            <div class="p-4 border-l-4 border-orange-400 bg-orange-50 rounded">
+                                <h4 class="font-semibold text-orange-800">Problemas de Datos</h4>
+                                <p class="text-sm text-gray-700">Inconsistencias en migración</p>
+                                <p class="text-xs text-orange-600 mt-1">Probabilidad: Media | Impacto: Medio</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-lg md:text-xl font-semibold mb-4 text-green-600">Planes de Mitigación</h3>
+                        <div class="space-y-4">
+                            <div class="p-4 border-l-4 border-green-400 bg-green-50 rounded">
+                                <h4 class="font-semibold text-green-800">Redundancia de Conexión</h4>
+                                <p class="text-sm text-gray-700">
+                                    • Configurar múltiples rutas de red<br>
+                                    • Monitoreo automático 24/7<br>
+                                    • Plan de contingencia manual
+                                </p>
+                            </div>
+                            
+                            <div class="p-4 border-l-4 border-green-400 bg-green-50 rounded">
+                                <h4 class="font-semibold text-green-800">Programa de Capacitación</h4>
+                                <p class="text-sm text-gray-700">
+                                    • Sesiones de entrenamiento personalizadas<br>
+                                    • Manual de usuario detallado<br>
+                                    • Soporte post-implementación
+                                </p>
+                            </div>
+                            
+                            <div class="p-4 border-l-4 border-green-400 bg-green-50 rounded">
+                                <h4 class="font-semibold text-green-800">Validación Exhaustiva</h4>
+                                <p class="text-sm text-gray-700">
+                                    • Pruebas de migración con datos de muestra<br>
+                                    • Validación cruzada con reportes existentes<br>
+                                    • Fase piloto antes del go-live
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Aprobación -->
+        <section id="aprobacion" class="mb-12">
+            <div class="bg-white rounded-lg shadow-lg p-6 md:p-8">
+                <h2 class="text-2xl md:text-3xl font-bold text-blue-900 mb-6">✅ Solicitud de Aprobación</h2>
+                
+                <div class="grid md:grid-cols-2 gap-8 mb-8">
+                    <div>
+                        <h3 class="text-lg md:text-xl font-semibold mb-4 text-red-800">Resumen de la Propuesta</h3>
+                        <div class="space-y-3 text-gray-700">
+                            <p><strong>Objetivo:</strong> Implementar sistema de BI con dashboards en tiempo real</p>
+                            <p><strong>Inversión:</strong> $8,500 USD (una vez) + $245 USD/mes</p>
+                            <p><strong>Tiempo:</strong> 3-4 semanas de implementación</p>
+                            <p><strong>ROI:</strong> 612% anual, recuperación en 1.7 meses</p>
+                            <p><strong>Beneficios:</strong> Ahorro de $5,055 USD/mes</p>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-lg md:text-xl font-semibold mb-4 text-green-800">Siguientes Pasos</h3>
+                        <ol class="space-y-2 text-gray-700">
+                            <li class="flex items-start">
+                                <span class="bg-blue-100 text-blue-800 rounded-full w-6 h-6 flex items-center justify-center text-sm font-semibold mr-3 mt-0.5 flex-shrink-0">1</span>
+                                <span>Aprobación de la propuesta por la gerencia</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="bg-blue-100 text-blue-800 rounded-full w-6 h-6 flex items-center justify-center text-sm font-semibold mr-3 mt-0.5 flex-shrink-0">2</span>
+                                <span>Asignación de presupuesto para licencias</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="bg-blue-100 text-blue-800 rounded-full w-6 h-6 flex items-center justify-center text-sm font-semibold mr-3 mt-0.5 flex-shrink-0">3</span>
+                                <span>Contratación de consultor especializado</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="bg-blue-100 text-blue-800 rounded-full w-6 h-6 flex items-center justify-center text-sm font-semibold mr-3 mt-0.5 flex-shrink-0">4</span>
+                                <span>Inicio del proyecto según cronograma</span>
+                            </li>
+                        </ol>
+                    </div>
+                </div>
+
+                <div class="bg-gradient-to-r from-blue-900 to-red-900 text-white p-6 rounded-lg">
+                    <h3 class="text-lg md:text-xl font-bold mb-4">🎯 Decisión Requerida</h3>
+                    <p class="mb-4">
+                        Solicitamos la aprobación para proceder con la implementación del Sistema de Business Intelligence 
+                        que transformará la capacidad analítica del casino y mejorará significativamente la toma de decisiones.
+                    </p>
+                    
+                    <div class="grid md:grid-cols-3 gap-4 mt-6">
+                        <div class="bg-white bg-opacity-20 p-4 rounded">
+                            <h4 class="font-semibold mb-2">Fecha de Decisión</h4>
+                            <p class="text-yellow-300 font-bold">15 de Enero, 2025</p>
+                        </div>
+                        <div class="bg-white bg-opacity-20 p-4 rounded">
+                            <h4 class="font-semibold mb-2">Inicio de Proyecto</h4>
+                            <p class="text-yellow-300 font-bold">22 de Enero, 2025</p>
+                        </div>
+                        <div class="bg-white bg-opacity-20 p-4 rounded">
+                            <h4 class="font-semibold mb-2">Go-Live Estimado</h4>
+                            <p class="text-yellow-300 font-bold">12 de Febrero, 2025</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Firmas -->
+                <div class="mt-8 pt-8 border-t-2 border-gray-200">
+                    <h3 class="text-lg font-semibold mb-6 text-blue-900">Firmas de Aprobación</h3>
+                    <div class="grid md:grid-cols-3 gap-8">
+                        <div class="text-center">
+                            <div class="border-b-2 border-gray-300 mb-2 h-16"></div>
+                            <p class="font-semibold">Gerente General</p>
+                            <p class="text-sm text-gray-600">Fecha: ___________</p>
+                        </div>
+                        <div class="text-center">
+                            <div class="border-b-2 border-gray-300 mb-2 h-16"></div>
+                            <p class="font-semibold">Director Financiero</p>
+                            <p class="text-sm text-gray-600">Fecha: ___________</p>
+                        </div>
+                        <div class="text-center">
+                            <div class="border-b-2 border-gray-300 mb-2 h-16"></div>
+                            <p class="font-semibold">Director de TI</p>
+                            <p class="text-sm text-gray-600">Fecha: ___________</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p class="mb-2">© 2024 Sistema de Business Intelligence - Casino</p>
+            <p class="text-sm text-gray-400">
+                Propuesta técnica desarrollada para modernización de reportes y análisis de datos
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // ROI Chart
+        const ctx = document.getElementById('roiChart');
+        if (ctx) {
+            new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: ['Mes 0', 'Mes 1', 'Mes 2', 'Mes 3', 'Mes 6', 'Mes 12'],
+                    datasets: [{
+                        label: 'Acumulado ($USD)',
+                        data: [-8500, -3445, 1610, 6665, 21995, 52155],
+                        borderColor: '#1E3A8A',
+                        backgroundColor: 'rgba(30, 58, 138, 0.1)',
+                        fill: true,
+                        tension: 0.4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        title: {
+                            display: true,
+                            text: 'Retorno de Inversión Acumulado'
+                        }
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: false,
+                            ticks: {
+                                callback: function(value) {
+                                    return '$' + value.toLocaleString();
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+        }
+
+        // Smooth scrolling for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
